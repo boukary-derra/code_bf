@@ -1,169 +1,18 @@
-# Politique de Confidentialite - Faso Sira
+Politique de confidentialité de Faso Sira
 
-**Derniere mise a jour : 14 avril 2026**
+La politique de confidentialité à jour se trouve à cette adresse :
+https://fasosira.com/privacy
 
-Faso Sira ("nous", "notre" ou "nos") est une application mobile developpee au Burkina Faso. Cette Politique de Confidentialite explique comment vos informations personnelles sont collectees, utilisees et protegees lorsque vous utilisez notre application.
+Pour supprimer votre compte ou vos données :
+https://fasosira.com/privacy#supprimer-mon-compte
 
-En utilisant Faso Sira, vous acceptez les pratiques decrites dans cette politique.
+Ce renvoi remplace le texte du 14 avril 2026.
 
----
 
-## 1. Presentation de l'application
+Faso Sira privacy policy
 
-Faso Sira est une application mobile disponible sur Android (Google Play) et iOS (App Store) qui regroupe trois modules educatifs :
+The current privacy policy (in French) is available at:
+https://fasosira.com/privacy
 
-- **ePermis** : Preparation au code de la route (QCM, panneaux de signalisation, audio en francais, dioula et moore)
-- **ePrepa** : Preparation aux examens scolaires (exercices PDF et QCM par niveau)
-- **eConcours** : Preparation aux concours nationaux du Burkina Faso
-
----
-
-## 2. Donnees collectees
-
-### 2.1 Donnees collectees automatiquement
-
-- **Identifiant anonyme Firebase** : A la premiere utilisation, un identifiant anonyme unique est cree via Firebase Authentication. Aucun email, mot de passe ou numero de telephone n'est requis.
-- **Donnees de diagnostic** : Firebase Crashlytics collecte automatiquement des rapports de plantage (type d'appareil, version du systeme d'exploitation, traces d'erreur) pour ameliorer la stabilite de l'application.
-- **Donnees d'utilisation** : Firebase Analytics collecte des donnees anonymisees sur l'utilisation de l'application (ecrans consultes, evenements, duree de session).
-- **Jeton de notification** : Firebase Cloud Messaging (FCM) genere un jeton pour l'envoi de notifications push. Vous pouvez desactiver les notifications dans les parametres de votre appareil.
-
-### 2.2 Donnees fournies par l'utilisateur
-
-- **Nom d'utilisateur** : Pseudonyme choisi par l'utilisateur pour le classement. Ce nom est public dans les classements.
-- **Avatar** : Selection d'un avatar parmi une liste predefinie.
-- **Ville** : Ville de l'utilisateur (optionnelle), utilisee pour le classement local.
-- **Code d'activation** : Codes saisis pour activer l'acces aux contenus. Ces codes sont enregistres dans notre base de donnees comme "utilises" pour empecher la reutilisation.
-
-### 2.3 Donnees stockees localement sur votre appareil
-
-- Progression et resultats des QCM (SharedPreferences)
-- Preferences d'acces et dates d'expiration (stockage securise chiffre)
-- Fichiers PDF et images en cache pour consultation hors ligne
-
-### 2.4 Utilisation de la camera
-
-L'application demande l'acces a votre camera **uniquement** pour scanner les codes QR d'activation. Aucune image ou video n'est enregistree ni transmise.
-
----
-
-## 3. Utilisation des donnees
-
-Vos donnees sont utilisees exclusivement pour :
-
-- Authentifier votre session de maniere anonyme
-- Afficher votre progression et votre classement
-- Envoyer des notifications sur les nouveautes et mises a jour
-- Ameliorer la stabilite et les performances de l'application
-- Gerer le systeme d'activation par codes
-
-Nous ne vendons, ne louons et ne partageons **jamais** vos donnees personnelles avec des tiers a des fins commerciales.
-
----
-
-## 4. Services tiers
-
-Faso Sira utilise les services tiers suivants :
-
-| Service | Fournisseur | Finalite |
-|---|---|---|
-| Firebase Authentication | Google | Authentification anonyme |
-| Cloud Firestore | Google | Stockage des profils, classements et contenus |
-| Firebase Storage | Google | Hebergement des fichiers PDF, images et audio |
-| Firebase Crashlytics | Google | Rapports de plantage et diagnostic |
-| Firebase Analytics | Google | Statistiques d'utilisation anonymisees |
-| Firebase Cloud Messaging | Google | Notifications push |
-| Facebook SDK | Meta | Partage de resultats (optionnel) |
-
-Ces services sont soumis a leurs propres politiques de confidentialite :
-- Google/Firebase : https://firebase.google.com/support/privacy
-- Meta/Facebook : https://www.facebook.com/privacy/policy
-
----
-
-## 5. Publicites
-
-L'application peut afficher des publicites internes (promotions de nos services ou de partenaires locaux). Ces publicites sont gerees par notre propre systeme et ne font **pas** appel a des regies publicitaires tierces (pas de Google Ads, pas de suivi publicitaire).
-
----
-
-## 6. Stockage et securite des donnees
-
-- Les donnees sont stockees sur les serveurs Firebase de Google, situes dans des centres de donnees securises.
-- Les donnees sensibles locales (cles d'acces) sont stockees dans un stockage chiffre sur votre appareil (flutter_secure_storage).
-- L'acces a la base de donnees est protege par des regles de securite Firestore qui limitent les operations aux utilisateurs authentifies.
-
----
-
-## 7. Conservation des donnees
-
-- Votre profil et vos scores sont conserves tant que vous utilisez l'application.
-- Les codes d'activation utilises sont conserves indefiniment pour empecher la reutilisation.
-- Vous pouvez demander la suppression de vos donnees en nous contactant (voir section 12).
-
----
-
-## 8. Donnees des enfants
-
-Faso Sira est une application educative qui peut etre utilisee par des mineurs dans un cadre scolaire. Nous ne collectons pas sciemment d'informations personnelles identifiables aupres d'enfants de moins de 13 ans au-dela de l'identifiant anonyme Firebase.
-
-Si vous etes parent ou tuteur et que vous pensez que votre enfant nous a fourni des informations personnelles, veuillez nous contacter afin que nous puissions prendre les mesures necessaires.
-
----
-
-## 9. Vos droits
-
-Conformement a la legislation du Burkina Faso, vous disposez des droits suivants :
-
-- **Acces** : Demander quelles donnees nous detenons sur vous
-- **Rectification** : Modifier votre nom d'utilisateur, avatar ou ville dans l'application
-- **Suppression** : Demander la suppression de votre compte et de vos donnees
-- **Opposition** : Desactiver les notifications push dans les parametres de votre appareil
-
-Pour exercer ces droits, contactez-nous (voir section 12).
-
----
-
-## 10. Suppression de compte et de vos donnees
-
-### Comment demander la suppression de votre compte
-
-Si vous souhaitez supprimer votre compte Faso Sira et les donnees associees, envoyez un email a **ciri.inov@gmail.com** avec l'objet **"Suppression de compte Faso Sira"** en indiquant votre nom d'utilisateur (si vous en avez un).
-
-Nous traiterons votre demande dans un delai de **30 jours**.
-
-### Donnees supprimees
-
-- Profil utilisateur (nom d'utilisateur, avatar, ville)
-- Historique de scores et classements
-- Identifiant Firebase Anonymous Auth
-
-### Donnees conservees apres suppression
-
-- Codes d'activation utilises : conserves indefiniment pour empecher la reutilisation (aucun lien avec votre identite)
-- Donnees analytiques anonymisees agregees : conservees (non liees a votre compte)
-
-### Donnees stockees localement
-
-Les donnees stockees sur votre appareil (progression, cache PDF/images) peuvent etre supprimees manuellement en desinstallant l'application.
-
----
-
-## 11. Modifications de cette politique
-
-Nous pouvons mettre a jour cette Politique de Confidentialite. En cas de modification significative, nous vous en informerons via une notification dans l'application. La date de derniere mise a jour est indiquee en haut de ce document.
-
----
-
-## 12. Nous contacter
-
-Pour toute question concernant cette Politique de Confidentialite :
-
-- **Email** : ciri.inov@gmail.com
-- **Telephone** : (+226) 02 20 24 02
-- **Pays** : Burkina Faso
-
----
-
-## 13. Droit applicable
-
-Cette Politique de Confidentialite est regie par les lois du Burkina Faso. Tout litige relatif a l'utilisation de l'application sera soumis a la juridiction competente du Burkina Faso.
+To delete your account or your data:
+https://fasosira.com/privacy#supprimer-mon-compte
